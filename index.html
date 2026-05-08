@@ -1,0 +1,273 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Super Charging - Smart E-bike Solutions</title>
+    <style>
+        :root {
+            --primary: #007bff;
+            --secondary: #28a745;
+            --dark: #343a40;
+            --light: #f8f9fa;
+            --accent: #ffc107;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            color: var(--dark);
+            background-color: #fff;
+        }
+        header {
+            background: var(--dark);
+            color: #fff;
+            padding: 1rem 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        nav {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+        nav a:hover {
+            color: var(--primary);
+        }
+        .logo {
+            font-size: 1.5rem;
+            color: var(--primary);
+        }
+        section {
+            padding: 100px 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://via.placeholder.com/1920x1080?text=Super+Charging+Campus') no-repeat center center/cover;
+            color: #fff;
+            text-align: center;
+            height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .hero h1 { font-size: 3.5rem; margin-bottom: 10px; }
+        .hero p { font-size: 1.5rem; max-width: 700px; }
+        .btn {
+            background: var(--primary);
+            color: #fff;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            margin-top: 20px;
+            display: inline-block;
+        }
+        h2 {
+            border-left: 5px solid var(--primary);
+            padding-left: 15px;
+            color: var(--dark);
+            margin-bottom: 30px;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 20px;
+        }
+        .card {
+            background: var(--light);
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+        .card h3 { color: var(--primary); margin-top: 0; }
+        .footer {
+            background: var(--dark);
+            color: #aaa;
+            text-align: center;
+            padding: 40px 0;
+            margin-top: 50px;
+        }
+        .market-stat {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: var(--secondary);
+            display: block;
+        }
+        .about-team img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            margin-bottom: 15px;
+        }
+        .placeholder-img {
+            background: #eee;
+            border: 2px dashed #ccc;
+            padding: 40px;
+            text-align: center;
+            margin: 20px 0;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <nav>
+        <div class="logo">SUPER CHARGING</div>
+        <a href="#home">Home</a>
+        <a href="#product">Product</a>
+        <a href="#marketing">Marketing</a>
+        <a href="#financials">Financials</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section id="home" class="hero" style="max-width: 100%; padding: 0;">
+    <h1>Super Charging</h1>
+    <p>Smart Charging for a Smarter City. No more searching, just charging.</p>
+    <a href="#product" class="btn">Explore Our Solutions</a>
+</section>
+
+<section>
+    <h2>Vision & Mission</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>Our Vision</h3>
+            <p>To eliminate charging anxiety and build a seamless, data-driven energy network for urban commuters.</p>
+        </div>
+        <div class="card">
+            <h3>Our Mission</h3>
+            <p>To optimize e-bike charging efficiency through the WeChat ecosystem, turning every charging station into a smart, accessible resource.</p>
+        </div>
+    </div>
+    <div class="card" style="margin-top: 20px;">
+        <h3>Value Proposition</h3>
+        <p><strong>Scan. See. Charge.</strong> Real-time availability, hassle-free reservations, and emergency power—all in one Mini-Program.</p>
+    </div>
+</section>
+
+<section id="product">
+    <h2>Product & Services</h2>
+    <p>We provide a comprehensive ecosystem designed for the modern e-bike user.</p>
+    
+    <div class="placeholder-img">
+        [INSERT GENERATED PRODUCT IMAGE HERE - UI MOCKUP]
+    </div>
+
+    <div class="grid">
+        <div class="card">
+            <h3>Smart Monitoring Map</h3>
+            <p>Real-time visibility of every charging port. Know exactly which port is free or how long until one becomes available.</p>
+        </div>
+        <div class="card">
+            <h3>Precision Reservation</h3>
+            <p><strong>Instant Booking:</strong> 30 min free hold. <br><strong>Scheduled Booking:</strong> Reserve up to 8 hours in advance for a small fee (¥0.3).</p>
+        </div>
+        <div class="card">
+            <h3>Smart Power Management</h3>
+            <p><strong>Auto-Stop:</strong> Stops when full, instant refunds. <br><strong>Overstay Control:</strong> Penalty system (¥0.3/hr after 5 hrs) to ensure turnover.</p>
+        </div>
+        <div class="card">
+            <h3>Emergency Power (Power Cube)</h3>
+            <p>Rent external batteries for ¥3/hr. Perfect for delivery riders and long-distance students.</p>
+        </div>
+    </div>
+</section>
+
+<section id="marketing">
+    <h2>Market Analysis</h2>
+    <div class="grid">
+        <div class="card" style="text-align:center;">
+            <span class="market-stat">350 Million+</span>
+            <p>E-bikes in China. A massive user base with high daily charging needs.</p>
+        </div>
+        <div class="card">
+            <h3>Target Audience</h3>
+            <ul>
+                <li><strong>University Students:</strong> Living in dorms with restricted charging access.</li>
+                <li><strong>Delivery Riders:</strong> Professionals who cannot afford battery downtime.</li>
+            </ul>
+        </div>
+    </div>
+    <div class="card" style="margin-top:20px;">
+        <h3>Market Opportunity</h3>
+        <p>Recent bans on indoor charging have created a massive demand for safe, outdoor, and smart charging solutions. We solve the "occupied but not charging" problem, increasing station efficiency by over 30%.</p>
+    </div>
+</section>
+
+<section id="financials">
+    <h2>Financial Plan</h2>
+    <p><em>(This section is a placeholder for Milestone 2)</em></p>
+    <div class="card">
+        <h3>Revenue Model</h3>
+        <ul>
+            <li><strong>Commission:</strong> 10% cut from every charging transaction at partner stations.</li>
+            <li><strong>Service Fees:</strong> Reservation fees and overstay penalties.</li>
+            <li><strong>Hardware:</strong> Sales of "Power Cube" cabinets and battery rental fees.</li>
+            <li><strong>Advertising:</strong> Targeted ads within the WeChat Mini-Program.</li>
+        </ul>
+    </div>
+</section>
+
+<section id="about" class="about-team">
+    <h2>About Our Team</h2>
+    <div class="grid">
+        <div class="card" style="text-align:center;">
+            <img src="https://via.placeholder.com/100?text=WP" alt="Wang Pengjie">
+            <h3>Wang Pengjie</h3>
+            <p><strong>Founder & COO</strong><br>Managing hardware procurement and logistics for our charging network.</p>
+        </div>
+        <div class="card" style="text-align:center;">
+            <img src="https://via.placeholder.com/100?text=Member+B" alt="Team Member B">
+            <h3>Team Member B</h3>
+            <p><strong>Product Lead</strong><br>Leading UI/UX design and logic development of the WeChat Mini-Program.</p>
+        </div>
+        <div class="card" style="text-align:center;">
+            <img src="https://via.placeholder.com/100?text=Member+C" alt="Team Member C">
+            <h3>Team Member C</h3>
+            <p><strong>Marketing Director</strong><br>Focusing on campus and community outreach for station partnerships.</p>
+        </div>
+        <div class="card" style="text-align:center;">
+            <img src="https://via.placeholder.com/100?text=Member+D" alt="Team Member D">
+            <h3>Team Member D</h3>
+            <p><strong>Finance Manager</strong><br>Managing pre-payment systems, deposits, and revenue distribution.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <div class="card">
+        <p>Questions? Reach out to our team at RMIT:</p>
+        <ul>
+            <li><strong>Email:</strong> s123456@student.rmit.edu.au (Example)</li>
+            <li><strong>Location:</strong> RMIT University / SUIBE Campus</li>
+        </ul>
+    </div>
+</section>
+
+<div class="footer">
+    <p>&copy; 2026 Super Charging Project Group. All Rights Reserved.</p>
+    <p>Assessment Task 1.1 - RMIT Entrepreneurship</p>
+</div>
+
+</body>
+</html>
